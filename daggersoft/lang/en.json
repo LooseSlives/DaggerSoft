@@ -1,0 +1,73 @@
+{
+  "DAGGERSOFT": {
+    "SETTINGS": {
+      "LANGUAGE": { "name": "Language", "hint": "Module UI language (synced with Foundry language)." },
+      "TIER": { "name": "Adversary Tier", "hint": "Current tier (1–4) for stats and damage." },
+      "FOLDER": { "name": "Adversaries Folder", "hint": "Folder name in Actors directory for created adversaries." },
+      "ACTION_SLOTS_STANDARD": { "name": "Action Slots: Standard", "hint": "Default action slots." },
+      "ACTION_SLOTS_VETERAN": { "name": "Action Slots: Veteran", "hint": "Default action slots." },
+      "ACTION_SLOTS_BOSS": { "name": "Action Slots: Boss", "hint": "Default action slots." },
+      "ACTION_SLOTS_ENVIRON": { "name": "Action Slots: Environment", "hint": "Default action slots." },
+      "STATUSES": { "name": "Use custom satus icons for defeated and vulnerable", "hint": "" },
+      "SHOW_DIFFICULTY": { "name": "Show difficulty in adversary name?", "hint": "" },
+      "ADVERSARY_ICON_FOLDER": { "name": "Default folder for adversary tokens", "hint": "File path to folder" },
+      "ACTION_ICON_FOLDER": { "name": "Default folder for action icons", "hint": "File path to folder" }
+    },
+    "CREATE": {
+      "TITLE": "New Adversary",
+      "PICK_TOKEN": "Token",
+      "HEADER": "New Adversary:",
+      "NAME_PLACEHOLDER": "Enter name...",
+      "ATTACK_NAME_PLACEHOLDER": "Enter attack name...",
+      "DESCRIPTION_PLACEHOLDER": "Enter description...",
+      "ROLE": {
+        "minion": "Minion",
+        "standard": "Standard",
+        "veteran": "Veteran",
+        "boss": "Boss",
+        "environment": "Environment"
+      },
+      "SIZE": {
+        "medium": "Medium",
+        "large": "Large",
+        "huge": "Huge",
+        "gargantuan": "Gargantuan"
+      },
+      "RANGE": {
+        "melee": "Melee",
+        "veryClose": "Very Close",
+        "close": "Close",
+        "far": "Far",
+        "veryFar": "Very Far"
+      },
+      "CANCEL": "Cancel",
+      "CREATE_BTN": "Create",
+      "ERR_NO_NAME": "Please enter an adversary name."
+    },
+    "ACTIONS": {
+      "TITLE": "Actions",
+      "STRESS": "Stress",
+      "COST_BASE": "Base",
+      "COST_STRESS": "Stress",
+      "COST_FEAR": "Fear",
+      "TYPE_ATTACK": "Attack",
+      "TYPE_DAMAGE": "Damage",
+      "TYPE_HEALING": "Healing",
+      "TYPE_FEATURE": "Feature",
+      "DAMAGE_WEAK": "Weak",
+      "DAMAGE_NORMAL": "Normal",
+      "DAMAGE_STRONG": "Strong",
+      "DAMAGE_NONE": "No damage",
+      "NAME_PLACEHOLDER": "Name",
+      "DESCRIPTION_PLACEHOLDER": "Description",
+      "CANCEL": "Cancel",
+      "SAVE": "Save",
+      "ERR_SELECT_ONE": "Select a single token.",
+      "ERR_NO_ACTOR": "No adversary sheet named \"{name}\" found in folder \"{folder}\"."
+    },
+    "CHAT":{
+      "GAIN_FEAR": "The GM gains a Fear",
+      "SPEND_FEAR": "The GM spends a Fear"
+    }
+  }
+}
