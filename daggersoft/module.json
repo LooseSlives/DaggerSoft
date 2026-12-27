@@ -6,6 +6,7 @@
     "minimum": "13",
     "verified": "13"
   },
+  "url": "https://github.com/LooseSlives/DaggerSoft",
   "authors": [
     {
       "name": "Evgeny",
@@ -51,5 +52,7 @@
         "GAMEMASTER": "OWNER"
       }
     }
-  ]
+  ],
+    "manifest": "https://github.com/LooseSlives/DaggerSoft/releases/download/current/module.json",
+    "download": "https://github.com/LooseSlives/DaggerSoft/releases/download/1.0.0/DaggerSoft.zip"
 }
