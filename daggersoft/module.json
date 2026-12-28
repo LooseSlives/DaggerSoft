@@ -53,6 +53,6 @@
       }
     }
   ],
-    "manifest": "https://github.com/LooseSlives/DaggerSoft/releases/download/latest/module.json",
-    "download": "https://github.com/LooseSlives/DaggerSoft/releases/download/latest/DaggerSoft.zip"
+    "manifest": "https://github.com/LooseSlives/DaggerSoft/releases/download/current/module.json",
+    "download": "https://github.com/LooseSlives/DaggerSoft/releases/download/1.0.0/DaggerSoft.zip"
 }
