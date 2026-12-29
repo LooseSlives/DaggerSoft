@@ -1,7 +1,7 @@
 {
   "id": "daggersoft",
   "title": "DaggerSoft",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13"
@@ -54,5 +54,5 @@
     }
   ],
     "manifest": "https://github.com/LooseSlives/DaggerSoft/releases/download/current/module.json",
-    "download": "https://github.com/LooseSlives/DaggerSoft/releases/download/1.1.0/DaggerSoft.zip"
+    "download": "https://github.com/LooseSlives/DaggerSoft/releases/download/1.1.1/DaggerSoft.zip"
 }

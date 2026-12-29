@@ -35,7 +35,7 @@ class SelectedTokenWindow extends ApplicationV2 {
         cost: "base",       // base | stress | fear
         type: "attack",     // Attack | Damage | Healing | Feature
         range: "melee",     // melee | veryClose | close | far | veryFar
-        damage: "normal"    // weak | normal | strong
+        damage: "normal",   // weak | normal | strong
     };
 
 
@@ -65,7 +65,8 @@ class SelectedTokenWindow extends ApplicationV2 {
 
         const controlled = canvas.tokens.controlled;
         this.token = controlled?.[0] ?? null;
-        this.actor = this.token?.document.baseActor;
+        this.actor = this.token?.actor;
+        this.baseActor = this.token?.document.baseActor;
         if (!this.actor) return null;
         if (controlled.length > 1 && !controlled.every(t => getRole(t.actor) === "minion")) return null;
 
@@ -121,7 +122,10 @@ class SelectedTokenWindow extends ApplicationV2 {
 
         return {
             actorName: this.actor.name,
-            stressLabel: `${t("ACTIONS.STRESS")}: ${stressVal}/${stressMax}`,
+            stressMarked: 'S'.repeat(stressVal),
+            stressClear: 'S'.repeat(stressMax - stressVal),
+            major: this.actor.system.damageThresholds.major,
+            severe: this.actor.system.damageThresholds.severe,
             features: [firstFeature, ...itemFeatures],
             emptySlots: Array.from({ length: emptySlotsCount }),
             draft: this.draft,
@@ -160,7 +164,13 @@ class SelectedTokenWindow extends ApplicationV2 {
         return `
       <div class="ds-actions-header">
         <div class="ds-actor-name">${foundry.utils.escapeHTML(context.actorName)}</div>
-        <div class="ds-stress-badge">${context.stressLabel}</div>
+        <div class="ds-info-badges">
+            <div>
+                <span class="ds-cost cost-clear">${context.stressMarked}</span>
+                <span class="ds-cost cost-stress">${context.stressClear}</span>
+            </div>
+            <div><i class="fa-solid fa-shield"></i> ${context.major}/${context.severe}</div>
+        </div>
       </div>
 
       <div class="ds-feature-list">
@@ -281,7 +291,7 @@ class SelectedTokenWindow extends ApplicationV2 {
         root.querySelector('[data-action="save-feature"]')?.addEventListener("click", async () => {
             const name = this.draft.name.trim() || "Action";
             const description = this.draft.description.trim() || ""
-            const actor = this.actor;
+            const actor = this.baseActor;
             const type = this.draft.type;
             const cost = [];
             switch (this.draft.cost) {
@@ -396,6 +406,14 @@ class SelectedTokenWindow extends ApplicationV2 {
                     };
                     action.cost = originalCost;
                 };
+
+                setTimeout(() => {
+                    // Проверяем, что окно всё ещё открыто и не было закрыто пользователем за эти 1.5 секунды
+                    if (this.rendered) {
+                        this.render();
+                    }
+                }, 1500);
+
             });
         });
     }

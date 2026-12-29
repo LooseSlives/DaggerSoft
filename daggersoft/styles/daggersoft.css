@@ -66,7 +66,15 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  font-size: 18px;
   font-weight: 700;
+}
+
+.ds-info-badges {
+  display: flex;
+  justify-content: end;
+  align-items: right;
+  gap: 5px;
 }
 
 .ds-feature-list {
@@ -112,6 +120,7 @@
 .ds-cost.cost-stress { color: #4da6ff; }
 .ds-cost.cost-fear { color: #ff5252; }
 .ds-cost.cost-base { color: #c7c7d1; }
+.ds-cost.cost-clear { color: #555555; }
 
 .ds-slot-empty {
   background: var(--color-bg, #19181d);
