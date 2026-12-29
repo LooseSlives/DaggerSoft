@@ -42,7 +42,45 @@
       },
       "CANCEL": "Cancel",
       "CREATE_BTN": "Create",
-      "ERR_NO_NAME": "Please enter an adversary name."
+      "ERR_NO_NAME": "Please enter an adversary name.",
+      "EXPERIENCE": {
+        "BATTLE": {
+          "minion": {
+            "name": "Swarm & Press",
+            "description": "overwhelm by numbers, knock foes prone, pin them down, and block escapes"
+          },
+          "standard": {
+            "name": "Drilled & Ready",
+            "description": "cover a flank, hold the line, and execute reliable, no-nonsense strikes"
+          },
+          "veteran": {
+            "name": "Blood & Discipline",
+            "description": "read feints, punish careless openings, and trade heavy blows without flinching"
+          },
+          "boss": {
+            "name": "Master of the Battlefield",
+            "description": "dictate the tempo, break formations, and turn terrain or enemy misses into openings"
+          }
+        },
+        "SOCIAL": {
+          "minion": {
+            "name": "Whispers in the Crowd",
+            "description": "chime in, spread rumors, stir up panic, and echo the leader’s threats."
+          },
+          "standard": {
+            "name": "Streetwise Haggler",
+            "description": "strike a bargain, talk past a patrol, and read the mood of the locals"
+          },
+          "veteran": {
+            "name": "Hard-Earned Authority",
+            "description": "force compliance, deliver a grim ultimatum, and shut down upstarts with a look"
+          },
+          "boss": {
+            "name": "Command the Room",
+            "description": "hijack the conversation, play on others' ambitions and fears, and rewrite the terms on the fly"
+          }
+        }
+      }
     },
     "ACTIONS": {
       "TITLE": "Actions",

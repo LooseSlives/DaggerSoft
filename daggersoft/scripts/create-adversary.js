@@ -225,6 +225,22 @@ export class CreateAdversaryDialog extends HandlebarsApplicationMixin(Applicatio
 
     const size = this.formState.size;
 
+    const exp1Id = foundry.utils.randomID();
+    const exp2Id = foundry.utils.randomID();
+
+    const experiences = {
+      exp1Id: {
+        name: game.i18n.localize(`DAGGERSOFT.CREATE.EXPERIENCE.BATTLE.${role}.name`),
+        value: TABLES.experience[tier][role],
+        description: game.i18n.localize(`DAGGERSOFT.CREATE.EXPERIENCE.BATTLE.${role}.description`),
+      },
+      exp2Id: {
+        name: game.i18n.localize(`DAGGERSOFT.CREATE.EXPERIENCE.SOCIAL.${role}.name`),
+        value: TABLES.experience[tier][role],
+        description: game.i18n.localize(`DAGGERSOFT.CREATE.EXPERIENCE.SOCIAL.${role}.description`),
+      },
+    };
+
     const actorData = {
       name: fullName,
       type: resolveActorType(role),
@@ -243,6 +259,7 @@ export class CreateAdversaryDialog extends HandlebarsApplicationMixin(Applicatio
         damageThresholds: { major, severe },
         type: resolveRoleType(role),
         size: size,
+        experiences: experiences,
       },
       prototypeToken: {
         name: fullName,
@@ -263,9 +280,9 @@ export class CreateAdversaryDialog extends HandlebarsApplicationMixin(Applicatio
       const minionAction = {
         name: `${game.i18n.localize("DAGGERSOFT.CREATE.ROLE.minion")} (${TABLES.minionsDamage[tier]})`,
         type: "feature",
-        img: `modules/${MODULE_ID}/icons/feature/player-next.png`,
+        img: `modules / ${MODULE_ID} /icons/feature / player - next.png`,
         system: {
-          description: `${game.i18n.localize("DAGGERSOFT.ACTIONS.MINION_FEATURE")}`,
+          description: `${game.i18n.localize("DAGGERSOFT.ACTIONS.MINION_FEATURE")} `,
           featureForm: "passive", // "passive", "action"
         }
       };

@@ -37,6 +37,12 @@ export const TABLES = {
     3: { minion: 15, standard: 17, veteran: 19, boss: 18 },
     4: { minion: 18, standard: 20, veteran: 22, boss: 21 }
   },
+  experience: {
+    1: { minion: 1, standard: 2, veteran: 3, boss: 4 },
+    2: { minion: 1, standard: 2, veteran: 3, boss: 4 },
+    3: { minion: 2, standard: 3, veteran: 4, boss: 5 },
+    4: { minion: 2, standard: 3, veteran: 4, boss: 5 }
+  },
   thresholds: {
     1: { minion: [1, 1], standard: [6, 12], veteran: [6, 12], boss: [6, 12] },
     2: { minion: [1, 1], standard: [10, 20], veteran: [10, 20], boss: [10, 20] },
